@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bresca : politique de confidentialité</title>
+<style>
+  body {
+    margin: 0 auto;
+    max-width: 44rem;
+    padding: 2rem 1.25rem 4rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #2b2118;
+    background: #fffaf2;
+  }
+  h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .date { color: #6b5a48; margin-top: 0; }
+  .summary {
+    background: #fdecc8;
+    border-left: 4px solid #d9962b;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e6d6bf;
+    font-size: 0.9rem;
+    color: #6b5a48;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f3e9dc; background: #1e1913; }
+    .date, footer { color: #b9a68f; }
+    .summary { background: #3a2c17; }
+    footer { border-top-color: #3a2c17; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Politique de confidentialité de Bresca</h1>
+<p class="date">En vigueur au 7 décembre 2026</p>
+
+<p class="summary"><strong>Important : l'application Bresca ne collecte aucune donnée.</strong> Tout ce que vous saisissez reste sur votre téléphone, chiffré. L'application n'accède pas à Internet et ne transmet aucune donnée à qui que ce soit, pas même à son éditeur. Vos données ne quittent le téléphone que si vous les sauvegardez vous-même, dans un fichier chiffré par votre mot de passe, à l'endroit de votre choix.</p>
+
+<h2>À propos</h2>
+<p>Bresca est une application mobile pour Android, éditée par <strong>Alessandrin Studio</strong>. C'est un <strong>projet personnel</strong>, conçu par un développeur de métier. Bresca s'adresse aux adultes. Elle ne collecte de toute façon aucune donnée, y compris celles d'un enfant.</p>
+<p>Le but initial de Bresca est de répondre à un besoin de formation :</p>
+<ul>
+  <li>se former au développement mobile sur Android : apprendre le langage Kotlin et la conception « mobile first » ;</li>
+  <li>ne pas se laisser dépasser par l'essor de l'intelligence artificielle : apprendre à travailler avec l'IA et structurer une méthode de travail en ce sens pour son quotidien.</li>
+</ul>
+<p>Le code a donc été écrit avec l'assistance d'une IA, en majorité avec le modèle Claude Opus 5.5, d'Anthropic.</p>
+<p>L'IA ne sert ici qu'à assister le développement. Elle n'est pas présente dans l'application et ne reçoit donc aucune donnée.</p>
+<p><strong>Attention :</strong> l'application est en cours de développement et évolue régulièrement. Alessandrin Studio se réserve donc le droit de la modifier à tout moment : ajouter, revoir ou retirer une fonctionnalité, même majeure.</p>
+<p>Ces évolutions ne changent rien aux engagements de cette page sur vos données.</p>
+<p>L'objectif de cette page est d'expliquer en détail notre vision des données et le traitement des informations que vous confiez à l'application.</p>
+
+<h2>Les données dans Bresca</h2>
+<p>Bresca est une application d'assistance au suivi de votre quotidien. Actuellement, elle permet de suivre vos finances (comptes, mouvements, budgets) et de faire des points réguliers.</p>
+<p>Nous sommes conscients que l'application traite des données personnelles. C'est pourquoi nous avons décidé d'appliquer une règle de conception stricte au traitement et au stockage des données.</p>
+
+<p>La politique de données de Bresca est simple : <strong>l'utilisateur est le seul et unique maître de ses données.</strong></p>
+
+<p>Cette politique est au centre de la conception de Bresca :</p>
+<ul>
+  <li>Toutes les données de l'application sont stockées sur <strong>votre téléphone</strong>, dans une base <strong>chiffrée</strong> dont la clé est protégée par le système Android (Android Keystore).</li>
+  <li>L'application est complètement <strong>isolée d'Internet</strong> : elle n'a pas l'autorisation d'y accéder et ne transmet rien elle-même. Tout reste <strong>100 % local</strong>.</li>
+  <li><strong>Vos données ne seront jamais envoyées</strong> à un tiers ni à l'éditeur.</li>
+  <li><strong>Attention : elles ne sont pas non plus copiées dans la sauvegarde en ligne d'Android.</strong></li>
+  <li>Ce choix n'est pas sans conséquence : aucune fonctionnalité nécessitant une connexion à Internet ne sera ajoutée à Bresca.</li>
+  <li>Une fonction de sauvegarde et de restauration (Réglages › Mes données) vous rend autonome avec vos données à tout moment (changement d'appareil, copie de sauvegarde à l'endroit de votre choix…).</li>
+</ul>
+
+<h2>La sauvegarde de vos données</h2>
+<ul>
+  <li>Le fichier de sauvegarde est <strong>chiffré par un mot de passe que vous choisissez</strong> (AES 256 bits, avec une clé tirée du mot de passe par un calcul volontairement lent, qui freine les essais au hasard) : sans lui, personne ne peut lire vos données, pas même l'éditeur.</li>
+  <li>Seules quelques informations techniques restent lisibles sans le mot de passe : la date de la sauvegarde et les numéros de version de l'application et de ses bases. Elles permettent de vérifier qu'une sauvegarde peut être restaurée ; elles ne disent rien de vous.</li>
+  <li>Le mot de passe est enregistré dans Bresca, dans sa base chiffrée, pour que vous puissiez le retrouver à tout moment dans Réglages › Mes données. Toute personne qui a accès à votre téléphone déverrouillé et à Bresca peut donc le lire.</li>
+  <li><strong>Notez-le aussi ailleurs que sur le téléphone</strong> : s'il est perdu, vos sauvegardes sont illisibles, et l'éditeur ne peut ni le retrouver ni le remplacer.</li>
+  <li>L'endroit où vous rangez le fichier relève de vous seul. Si vous choisissez un service en ligne dans le sélecteur de fichiers d'Android (Google Drive, par exemple), c'est l'application de ce service, et non Bresca, qui transporte le fichier, toujours chiffré.</li>
+</ul>
+
+<p><strong>Vos données vous appartiennent.</strong> Vous en êtes le seul responsable : personne d'autre n'a à les exploiter, les garder ou même les consulter.</p>
+<p>Nom, prénom, adresse, sexe, compte utilisateur, adresse e-mail, numéro de téléphone, carte bancaire, connexion à un service tiers ou à une banque : tout cela vous appartient, et aucune de ces informations n'est utile pour utiliser Bresca.</p>
+<p><strong>Ni Alessandrin Studio ni Bresca ne vous demanderont donc jamais la moindre de ces informations.</strong></p>
+<p>L'utilisation de l'application reste pleinement anonyme.</p>
+<p>Seul un pseudonyme, facultatif, pourra vous être proposé pour personnaliser l'application. Comme le reste, il ne quittera jamais votre téléphone.</p>
+
+<h2>Ce que Bresca s'engage à ne jamais faire</h2>
+<ul>
+  <li>Aucune publicité.</li>
+  <li>Aucune mesure d'audience, aucun traceur, aucune bibliothèque d'analyse.</li>
+  <li>Aucune revente, aucun partage de données : il n'y a rien à partager.</li>
+  <li>Aucun accès à votre position, vos contacts, vos photos, votre micro ou votre caméra.</li>
+</ul>
+
+<h2>Les seules autorisations de Bresca</h2>
+<ul>
+  <li><strong>Notifications</strong> : pour vous prévenir de certains événements liés aux fonctionnalités. Cette autorisation est facultative : elle ne vous est demandée que si vous activez un rappel, et vous pouvez la retirer à tout moment. Une notification n'affiche jamais de montant.</li>
+  <li><strong>Lancement au démarrage</strong> : pour remettre vos rappels en place après un redémarrage du téléphone. Cette autorisation est accordée à l'installation ; elle ne sert qu'à cela, et ne fait rien si aucun rappel n'est activé.</li>
+</ul>
+<p>Sauvegarder ou restaurer ne demande aucune autorisation : c'est vous qui choisissez le fichier, avec le sélecteur de fichiers d'Android.</p>
+
+<h2>Conservation et suppression des données</h2>
+<p>Vos données restent sur votre téléphone tant que l'application y est installée. Vous pouvez les supprimer à tout moment en effaçant les données de l'application (Paramètres › Applications › Bresca › Stockage) ou en la désinstallant. Vos fichiers de sauvegarde ne sont pas supprimés avec l'application : ils restent là où vous les avez rangés, et c'est à vous de les effacer.</p>
+<p><strong>Attention :</strong> rien n'est copié automatiquement ; seules les sauvegardes que vous faites existent en dehors du téléphone. Sans sauvegarde, ou sans son mot de passe, l'éditeur ne pourra récupérer aucune information en cas de perte du téléphone ou de suppression des données.</p>
+<p>Pensez à faire des sauvegardes régulières (Réglages › Mes données), et à garder votre mot de passe de sauvegarde ailleurs que sur le téléphone.</p>
+
+<h2>Vos droits</h2>
+<p><strong>Vous avez la pleine et entière maîtrise de vos données, et vous en êtes le seul responsable.</strong></p>
+<p>L'éditeur ne détenant aucune donnée vous concernant, il n'a rien à vous communiquer, rectifier ou effacer. Pour toute question, vous pouvez écrire à l'adresse ci-dessous.</p>
+
+<h2>Évolutions de cette page</h2>
+<p>Si une future version de Bresca changeait la façon dont vos données sont traitées sur votre téléphone (par exemple une nouvelle autorisation), toujours dans le respect des engagements ci-dessus, cette page serait mise à jour avant la publication de cette version, avec une nouvelle date d'entrée en vigueur, et vous en seriez informé à l'ouverture de l'application.</p>
+
+<h2>Google Play</h2>
+<p>Si vous installez Bresca depuis Google Play, Google traite certaines informations selon ses propres règles (installation, mises à jour, et, si vous l'avez accepté dans les réglages de votre téléphone, des rapports de plantage anonymes que Google met à la disposition des développeurs sous forme de statistiques). Ces traitements relèvent de la <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité de Google</a>. Ils ne contiennent aucune des données que vous saisissez dans Bresca.</p>
+
+<h2>Contact</h2>
+<p>Alessandrin Studio : <a href="mailto:alessandrin.studio@gmail.com">alessandrin.studio@gmail.com</a></p>
+
+<footer>© 2026 Alessandrin Studio. Tous droits réservés.</footer>
+
+</body>
+</html>
